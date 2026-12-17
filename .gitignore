@@ -1,0 +1,19 @@
+# Секреты — никогда в git
+.env
+.env.*
+!.env.example
+
+# Личное — не для общего репозитория
+CLAUDE.local.md
+.claude/settings.local.json
+
+# Служебное
+node_modules/
+.DS_Store
+Thumbs.db
+.venv/
+__pycache__/
+*.pyc
+*.db
+keys.txt
+env.*
